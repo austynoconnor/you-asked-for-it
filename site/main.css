@@ -67,3 +67,8 @@ footer { background: var(--ink); color: #cfc8bd; padding: 0 var(--edge) 36px; fo
   .text, .top .text { padding: 22px 20px 24px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+@media (min-width: 821px) and (max-width: 1080px) {
+  .top { display: flex; }
+  .top .cover { border-right: 0; border-bottom: 5px solid var(--ink); border-radius: 20px 20px 0 0; }
+  .top .cover img { aspect-ratio: 640 / 380; object-position: bottom; }
+}
