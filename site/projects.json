@@ -1,0 +1,11 @@
+[
+  {
+    "id": "chord-reporter",
+    "title": "Chord Reporter",
+    "asked": "Learn stenography in a fun way",
+    "about": "Take the record at eight silly trials and learn to write whole words in one press. The goose is guilty.",
+    "path": "chord-reporter/",
+    "cover": "covers/chord-reporter.svg",
+    "source": "https://github.com/austynoconnor/you-asked-for-it"
+  }
+]

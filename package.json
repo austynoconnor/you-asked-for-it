@@ -1,0 +1,12 @@
+{
+  "name": "you-asked-for-it",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "db:local": "npx wrangler d1 migrations apply you-asked-for-it-votes --local",
+    "dev": "npx wrangler dev",
+    "db:live": "npx wrangler d1 migrations apply you-asked-for-it-votes --remote",
+    "deploy": "npx wrangler deploy",
+    "test": "node --test site/chord-reporter/test/steno.test.js"
+  }
+}

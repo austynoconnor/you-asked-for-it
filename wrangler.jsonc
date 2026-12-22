@@ -1,0 +1,8 @@
+{
+  "name": "you-asked-for-it",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./site", "run_worker_first": ["/api/*"], "binding": "ASSETS" },
+  // Run "npx wrangler d1 create you-asked-for-it-votes" once, then paste the id it prints here.
+  "d1_databases": [{ "binding": "DB", "database_name": "you-asked-for-it-votes", "database_id": "8979d5b0-2221-47e6-a41c-e1636cad0e89", "migrations_dir": "migrations" }]
+}
